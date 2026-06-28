@@ -1,0 +1,44 @@
+# Environment files
+.env
+.env.*
+!.env.example
+app/.env
+sewer/.env
+
+# Dependencies
+node_modules/
+app/node_modules/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+.venv/
+env/
+.env/
+*.egg-info/
+build/
+dist/
+
+# AWS Lambda artifacts
+lambda.zip
+sewer/lambda.zip
+
+# Large media / Temporary generated audio files
+background_music.wav
+background_music.mp3
+sewer/background_music.wav
+sewer/background_music.mp3
+sewer/out/
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

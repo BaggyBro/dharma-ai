@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic>=2.0
+python-dotenv
+requests
+httpx
+mangum
+supabase
+smallestai==3.1.0
+numpy==1.26.4
