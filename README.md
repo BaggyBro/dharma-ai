@@ -9,7 +9,7 @@ DharmaAI is an AI-powered spiritual guidance platform designed to bring ancient 
 The DharmaAI ecosystem consists of:
 1. **Frontend**: A React Native (Expo) mobile application.
 2. **Backends**:
-   - **FastAPI Backend (`sewer/`)**: Asynchronous microservice optimized for AWS Lambda, using NumPy/native wave operations for lightweight audio mixing.
+   - **FastAPI Backend (`server/`)**: Asynchronous microservice optimized for AWS Lambda, using NumPy/native wave operations for lightweight audio mixing.
    - **Flask Backend (`main_server.py`)**: Monolithic/legacy server utilizing `pydub` (requires `ffmpeg`) and Google Gemini.
 3. **Database & Storage**:
    - **Supabase**: Handles authentication, user profiles, message logs, and audio storage.
@@ -64,7 +64,7 @@ The frontend is a cross-platform mobile application built using **Expo 53** and 
 
 DharmaAI includes two distinct python backends, both adaptable for AWS Lambda deployment.
 
-### 1. FastAPI "Sewer" Server (`sewer/`)
+### 1. FastAPI "Server" Server (`server/`)
 A performant and modern asynchronous backend configured for containerized deployment.
 - **Technologies**: FastAPI, Uvicorn, HTTPX, Mangum (ASGI adapter for AWS Lambda), NumPy, Supabase-py.
 - **Guidance Generation**: Calls the Google Gemini API (`gemini-1.5-flash`) asynchronously. It fetches the last 5 messages from the database to retain conversational context.
@@ -112,7 +112,7 @@ EXPO_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
 EXPO_PUBLIC_FLASK_URL=your_backend_server_url
 ```
 
-### FastAPI Sewer Backend (`sewer/.env`)
+### FastAPI Server Backend (`server/.env`)
 ```env
 EXPO_PUBLIC_SUPABASE_URL=your_supabase_project_url
 EXPO_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
